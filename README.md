@@ -1,8 +1,10 @@
-# Raconte-moi ! · alpha-0.1.1.0
+# Raconte-moi ! · alpha-0.1.2.0 · préparation
+
+La [phase A de RM-002](reports/RM-002_preparation.md) prépare l’installation privée. Les [scripts de qualification](installer/README.md) sont réservés aux essais sur CODEX_VM. Aucune livraison personnelle à ce stade. La version d’atelier déjà livrée reste alpha-0.1.1.0.
 
 Atelier de dessin local pour Windows x64. [Intention](BRIEF.md) · [Mission](missions/RM-001_atelier.md) · [Composants et licences](NOTICE.md) · [Compte rendu](reports/RM-001.md)
 
-## Essayer sur la VM
+## Essayer la référence RM-001 sur la VM
 
 Ouvrir **Raconte-moi.exe** dans le dossier Documents\Livraisons\Raconte-moi-alpha-0.1.1.0-VM. WebView2 Evergreen doit être présent. Le runtime .NET et les ressources sont intégrés. Aucun compte, SDK utilisateur, serveur ou navigateur à ouvrir.
 
@@ -13,6 +15,8 @@ Ouvrir **Raconte-moi.exe** dans le dossier Documents\Livraisons\Raconte-moi-alph
 5. F1 donne les raccourcis, la version, les notices et les outils de diagnostic. Échap revient à la toile.
 
 ## Retrouver son travail
+
+À partir de la préparation RM-002, le dialogue propose le titre courant avec une extension adaptée, y compris pour la sélection. Seule la suggestion est adaptée aux règles de Windows. Le titre reste intact dans le tableau. La vue est recadrée sur le contenu à la réouverture.
 
 Un fichier .excalidraw contient une scène JSON, son titre et les images utilisées. La caméra et le thème restent indépendants. Préférer des fichiers locaux. Limite de 48 Mio par fichier et de 4 096 px sur le grand côté des images produites.
 
