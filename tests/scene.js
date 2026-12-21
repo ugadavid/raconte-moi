@@ -15,6 +15,7 @@ export async function check({api,fit,show,toggle,run,s,draft,switchTo}){
     const user=doc(), original=JSON.stringify(user)
     const [r,t,a,p]=user.elements
     await assert(user.elements.length===4&&r.x===607&&t.text==='lune'&&a.endBinding.elementId===r.id&&p.points.length>2,'reprise de la scène interrompue')
+    await assert(await test('repair'),'primaire réparé et secours intact')
     await call('save',original)
     await test('lock')
     let denied=false

@@ -23,10 +23,10 @@ function Tool({icon,title,click,label=false,primary=false}) {
 const options={canvasActions:{changeViewBackgroundColor:false,clearCanvas:false,export:false,loadScene:false,saveToActiveFile:false,toggleTheme:false,saveAsImage:false}}
 const wait=ms=>new Promise(r=>setTimeout(r,ms))
 const info=await call('init')
-let first=example(),warning=''
+let first=example(),warning='',repair=false
 for(const raw of [info.draft,info.previous]) {
   if(raw==null) continue
-  try {first=read(JSON.parse(raw));break}
+  try {first=read(JSON.parse(raw));repair=!!warning;break}
   catch {warning='Session illisible. Repli sur la dernière copie lisible ou l’exemple.';call('failed','restore').catch(()=>{})}
 }
 delete info.draft
@@ -60,7 +60,8 @@ function App(){
     try {
       const json=JSON.stringify(doc)
       if(json===s.lastDraft)return true
-      await call('draft',json)
+      await call(repair?'repair':'draft',json)
+      repair=false
       s.lastDraft=json
       return true
     }
@@ -104,13 +105,14 @@ function App(){
     s.hash=hashElementsVersion(actual)
     s.ok=true
     await call(s.op||'restored')
-    if(s.op) await draft()
+    if(s.op||repair) await draft()
     await call('ready')
     focus()
     if(RECETTE) import('../tests/scene.js').then(m=>m.check({api,fit,show,toggle,run,s,draft,notify,switchTo}))
   }
   function switchTo(next,op) {
     clearTimeout(s.timer)
+    say('')
     s.ok=false;s.op=op;s.dirty=!!next.dirty;s.example=!!next.example;s.title=next.name
     rename(next.name);mark(s.dirty);savedSet(false);highlight(palette[0][1])
     boardSet({...next,key:++s.seq})
@@ -163,6 +165,11 @@ function App(){
       appState:{currentItemStrokeColor:c},captureUpdate:CaptureUpdateAction.IMMEDIATELY})
     highlight(c);focus()
   }
+  useEffect(()=>{
+    if(!warning)return
+    const timer=setTimeout(()=>say(current=>current===warning?'':current),6500)
+    return ()=>clearTimeout(timer)
+  },[])
   useEffect(()=>{
     window.finish=async()=>{
       if(s.busy||!s.ok) return

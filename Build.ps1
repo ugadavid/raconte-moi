@@ -19,7 +19,8 @@ if ($Recette) {
     if ($LASTEXITCODE) {throw 'Échec de la construction instrumentée'}
     $profile = '.test/session/Raconte-moi'
     New-Item -ItemType Directory -Force -Path $profile | Out-Null
-    Copy-Item tests/lune.json "$profile/session.json"
+    Copy-Item tests/lune.json "$profile/session.json.previous"
+    Set-Content "$profile/session.json" '{' -NoNewline
     Set-Content "$profile/theme" 'dark' -NoNewline
     Set-Content .test/verdict.txt ''
     $p = Start-Process -FilePath '.\bin\Release\net10.0-windows\win-x64\Raconte-moi.exe' -ArgumentList '--recette' -PassThru

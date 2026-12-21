@@ -112,7 +112,7 @@ sealed partial class Atelier : Form
     {
         long start = Stopwatch.GetTimestamp();
         string expected = action switch {
-            "save" or "png" or "svg" or "editable" or "draft" => "écriture et relecture identiques",
+            "save" or "png" or "svg" or "editable" or "draft" or "repair" => "écriture et relecture identiques",
             "image" or "copy" => "presse-papiers relu",
             "open" => "lecture JSON",
             "new" => "aucun objet après création",
@@ -129,6 +129,8 @@ sealed partial class Atelier : Form
                     draft = Recover(Draft), previous = Recover(Draft + ".previous") },
                 "theme" when input is "light" or "dark" => Write(Theme, input, true),
                 "draft" => Write(Draft, input, true),
+                // Keep the known-good .previous while replacing a damaged primary.
+                "repair" => Write(Draft, input, false),
                 "save" or "editable" or "png" or "svg" => Save(action, input),
                 "image" => CopyImage(Convert.FromBase64String(input)),
                 "copy" => CopyText(input),
@@ -148,7 +150,7 @@ sealed partial class Atelier : Form
         catch (Exception ex) {
             error = ex is InvalidDataException or JsonException ? "Contenu invalide ou trop volumineux." : "Opération impossible. Vérifiez les droits et la destination.";
             journal.Add(id.ToString(), action == "failed" && input is ("open" or "new" or "export" or "restore" or "draft") ? input : "io-" + (action switch {
-                "save" or "open" or "draft" or "png" or "svg" or "image" or "copy" or "editable" => action, _ => "atelier"
+                "save" or "open" or "draft" or "repair" or "png" or "svg" or "image" or "copy" or "editable" => action, _ => "atelier"
             }), start, expected, ex.GetType().Name, false);
         }
         if (!closing) web.CoreWebView2.PostWebMessageAsJson(JsonSerializer.Serialize(new { id, result, error }));

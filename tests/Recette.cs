@@ -11,6 +11,12 @@ sealed partial class Atelier
         try {
             object result = true;
             switch(command){
+                case "repair":
+                    using(var doc = JsonDocument.Parse(Storage.Read(Draft))) {
+                        result = doc.RootElement.GetProperty("elements").GetArrayLength()==4 &&
+                            Storage.Read(Draft+".previous").SequenceEqual(Storage.Read("tests/lune.json"));
+                    }
+                    break;
                 case "memory":
                     var buffer = new Journal(Target("excalidraw"), "test");
                     for(int i=0;i<530;i++)
