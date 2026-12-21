@@ -1,12 +1,12 @@
-# Raconte-moi ! · alpha-0.1.2.0 · préparation
+# Raconte-moi ! · alpha-0.1.2.0
 
-La [phase A de RM-002](reports/RM-002_preparation.md) prépare l’installation privée. Les [scripts de qualification](installer/README.md) sont réservés aux essais sur CODEX_VM. Aucune livraison personnelle à ce stade. La version d’atelier déjà livrée reste alpha-0.1.1.0.
+Corail accueille le premier dessin dans [RM-002](reports/RM-002.md). Le Setup français est réservé à la remise privée à David après recette indépendante de Dot. Les [instructions de recette sur CODEX_VM](installer/README.md) précisent comment isoler un lancement normal. La [préparation](reports/RM-002_preparation.md) décrit les deux finitions.
 
 Atelier de dessin local pour Windows x64. [Intention](BRIEF.md) · [Mission](missions/RM-001_atelier.md) · [Composants et licences](NOTICE.md) · [Compte rendu](reports/RM-001.md)
 
-## Essayer la référence RM-001 sur la VM
+## Essayer l’atelier
 
-Ouvrir **Raconte-moi.exe** dans le dossier Documents\Livraisons\Raconte-moi-alpha-0.1.1.0-VM. WebView2 Evergreen doit être présent. Le runtime .NET et les ressources sont intégrés. Aucun compte, SDK utilisateur, serveur ou navigateur à ouvrir.
+Après installation, laisser la case **Lancer Raconte-moi !** cochée ou utiliser le raccourci du menu Démarrer. WebView2 Evergreen doit être présent. Le runtime .NET et les ressources sont intégrés. La référence RM-001 reste disponible séparément sur la VM.
 
 1. Déplacer le cadre « Imaginer » par son bord. La flèche accompagne le mouvement. Double-cliquer sur le texte pour le modifier.
 2. Essayer P pour le crayon, les cinq feutres en bas et les options de trait à gauche. Maintenir Espace et glisser pour se déplacer. Ctrl + molette zoome au pointeur. Le viseur en bas à droite recadre le contenu.
