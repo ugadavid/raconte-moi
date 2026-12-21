@@ -24,7 +24,9 @@ La version Windows est lue depuis l’exécutable issu du projet. Les manifestes
 
 ## Intégration réservée à la phase B
 
-Attendre l’instruction de Dot et les fichiers approuvés par David et GPTouille. Conserver à l’identique les sources graphiques fournies. Prévoir les points suivants.
+David a adopté **Corail**. Le [kit et ses consignes de recette](Corail/Lisez-moi.md) sont disponibles. Attendre l’instruction de Dot pour la phase B. Conserver les sources graphiques à l’identique.
+
+- Ajouter au Setup de livraison la case **« Lancer Raconte-moi ! » cochée par défaut**. Vérifier les deux choix après installation neuve et mise à jour, ainsi que l’absence de lancement en mode silencieux.
 
 - PNG transparent et bandeau dans les ressources locales du projet. Examiner la lisibilité et la transparence sur les deux thèmes.
 - ICO aux tailles 16, 20, 24, 32, 40, 48, 64, 96, 128 et 256 px. Renseigner ApplicationIcon du projet et Icon de la fenêtre. Vérifier l’exécutable, la barre des tâches et le raccourci réel.
