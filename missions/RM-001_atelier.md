@@ -1,0 +1,50 @@
+# RM-001 — L’atelier où l’on raconte une idée
+
+**21 décembre 2026 · Phase atelier · cible alpha-0.1.1.0 (Windows)**
+
+## Intention de Dot
+
+David veut un immense tableau sur lequel il peut écrire, tracer des flèches, gribouiller, dessiner à main levée et expliquer une idée à ses complices. L'export doit pouvoir être ouvert et compris en quelques secondes dans une conversation, sans perdre son dessin éditable. Le plaisir du geste prime, pas le nombre de fonctionnalités.
+
+Référence visuelle fournie : Excalidraw en mode sombre, toile presque noire occupant toute la fenêtre, barre d'outils flottante centrée en haut (main, sélection, formes, flèche, ligne, crayon, texte, gomme), petit inspecteur contextuel flottant à gauche (couleurs, famille/taille du texte, alignement, opacité, ordre des calques), zoom et annuler/rétablir en bas à gauche. Contenu manuscrit corail, flèches corail, rectangles arrondis aux contours dessinés et hachures croisées. Ne pas reproduire le navigateur ou l'incrustation vidéo : ils ne font pas partie du tableau.
+
+## Direction artistique
+
+- L'écran doit respirer : toile anthracite chaude #18191c, panneaux #25252e, bordures discrètes #393943, accent lavande #a99af4, texte clair #f3efe8 ; palette de feutres corail, menthe, bleu ciel, ocre, blanc. Équivalent clair papier ivoire et encre anthracite, pas de blanc aveuglant. Utiliser les mécanismes de thème du moteur plutôt qu'un habillage fragile. Un vrai style à main levée et une vraie police manuscrite redistribuable, pas une police système approximative.
+- Nom « Raconte-moi ! » visible mais discret, au coin supérieur gauche, titre de tableau éditable et état de sauvegarde sobre. Le tableau est le principal élément ; ni tableau de bord, ni gros bandeau, ni barre latérale permanente disproportionnée. Ne pas encombrer avec des cartes fictives ou des éléments de navigation décoratifs.
+- Premier lancement : un tableau de démonstration éditable, explicitement exemple, « Une idée, trois complices » : un trait libre, une petite constellation d'idées, des flèches et annotations manuscrites, quelques hachures. Composition aérée ; ne pas recopier le contenu de la capture. Un clic « Nouveau tableau » doit donner une toile réellement vide. L'exemple et la toile vide doivent avoir le même niveau de finition.
+- La première version sert de **référence interactive** que David pourra valider. Avant tout éventuel remplacement d'un composant ou branchement ultérieur, préserver cette référence visuelle et les gestes. Comparer captures de l'application à la référence (dimensions, thème, contenu et état identiques lorsqu'on compare deux rendus du même prototype). Ne jamais remplacer une expérience agréable par une version graphiquement appauvrie.
+
+## Socle et arbitrage technique
+
+Le moteur réel d'Excalidraw est la piste privilégiée : package officiel MIT, toile infinie, modèles de traits/objets, rendu sketch, annuler/rétablir et export PNG/SVG. Réutiliser plutôt que réécrire ces fonctions. Vérifier les versions réellement compatibles, licences, polices/assets et le fonctionnement offline (aucun CDN ni appel réseau obligatoire). Épingler les dépendances, conserver notices ; pas de marque ou logo tiers comme identité de notre application. Aucun choix de licence pour le code maison sans David. Si le moteur ne permet pas de tenir les critères, isoler la difficulté et proposer une alternative, sans simplifier graphiquement.
+Enveloppe Windows légère .NET 10 / WebView2, assets web locaux embarqués, modèle document indépendant des réglages de caméra. Choisir WPF ou WinForms motivé par l'intégration et les acquis locaux. Pas de base de données serveur ni compte utilisateur. Pas d'extension de navigateur, pas de code tiers distant exécuté. Pas de travail sur Zenith Ice.
+
+## Périmètre fonctionnel de la démonstration
+
+1. Créer et nommer un tableau. Panoramique, zoom centré sur le pointeur, recentrage sur le contenu, navigation fiable ; ne pas limiter le dessin à une page. Vrai dessin libre à la souris/éventuellement stylet, sélection simple et multiple, déplacer, redimensionner, supprimer, dupliquer, couleurs, épaisseur, remplissage/hachures, opacité, texte saisi au clavier, rectangles, losanges, ellipses, lignes, flèches et gomme. Flèches qui restent attachées aux objets ; annuler/rétablir. Raccourcis usuels documentés, pas de conflit avec la saisie.
+2. Enregistrer et ouvrir un seul document par fichier local, format ouvert JSON (format Excalidraw accepté). Prévoir enregistrement atomique, récupération locale de la dernière scène non enregistrée après interruption et protection de la dernière copie fiable. Le nouveau tableau doit être indépendant de l'exemple, et ne jamais écraser silencieusement un document existant. Ne pas publier de documents utilisateurs. Préférences locales (dont thème), pas de bibliothèque à administrer au premier jalon.
+3. « Partager mon idée » : copier l'image PNG du tableau et exporter PNG, SVG et fichier éditable en local. Export intégral des objets (pas seulement viewport), sélection si choisie, couleurs et texte lisibles, sans interface ni éléments invisibles ; bordure respirante ; taille d'image bornée avec indication si très grand. Vérifier réouverture et rendu du fichier réel, pas une promesse seulement. Collage dans un autre logiciel non prouvable à partir de la seule écriture presse-papiers : distinguer « copié » de « collé ». Pas d'envoi automatique aux IA, pas d'API IA pour l'instant. Import d'image local souhaitable si le moteur le permet proprement, sinon indiquer hors périmètre.
+4. Aide F1 accessible dans le thème actif, exactement quatre rubriques ordonnées Présentation · Raccourcis · Version · Outils. Expliquer le geste, retrouver son travail, version exacte et dépendances/licences hors ligne. Échap rend le focus au tableau ; pas de vol de saisie.
+5. Les règles de diagnostic : journal JSONL local borné et rotatif dans %LOCALAPPDATA%\McSkys\Logs\Raconte-moi\, heure UTC, session/opération, version, gravité, composant, étape, durée, attendu/constaté et dernière étape vérifiée, sans texte des dessins, noms privés, chemins, fichiers, presse-papiers ni secrets. Ouvrir le dossier des logs, consulter/copier le journal et bouton « Quelque chose n’a pas fonctionné » : figer les 2 minutes précédentes, préciser attendu/constaté, visualiser contenu/destination, retirer traces, copier ou annuler, lien/chemin vers My Tickets (pas de transport production). Tampon borné si journal indisponible. Pour nouvelle scène, sauvegarde, ouverture, export et copie, vérifier résultat métier sur la bonne cible et protéger la dernière version fiable en cas d'échec. Ne pas annoncer succès si écriture acceptée seulement.
+
+## Réalisation et recette
+
+Travail exclusivement dans C:\Users\codex\Documents\Projets\raconte-moi sur CODEX_VM, dépôt https://github.com/ugadavid/raconte-moi. Ne rien modifier dans les autres projets ni la Boîte. Code et données applicatives de développement jetables par défaut jusqu'au signal ATTENTION AUX DONNÉES, zéro migration ; préserver fichiers réels et historique Git. Tout est atelier privé, pas de mise en production ni distribution publique. Ne pas publier capture d'écran fournie, données privées ni builds.
+
+Créer AGENTS.md local autonome avec règles de graphique, diagnostic, versions, nettoyage, rapports et publication. Maintenir une seule version alpha-0.1.1.0 / 0.1.1.0 et exposer commit de build, notices et manifeste. Bravo si la première démo est utilisable, mais pas de Setup sur ZI avant que David choisisse l'icône et les illustrations d'installateur. Préparer une **livraison exécutable de recette sur VM** (sans SDK utilisateur, WebView2 Evergreen déjà présent acceptable), sous C:\Users\codex\Documents\Livraisons\Raconte-moi-alpha-0.1.1.0-VM. Point d'entrée clair et unique, aucun raccourci bureau superflu. Laisser une démonstration directement ouvrable sur la VM.
+
+Vérifier au minimum dans la vraie fenêtre Windows (pas seulement tests DOM) :
+- thème sombre et clair, vue d'ensemble à taille confortable 1920×1080 et fenêtre redimensionnée ; captures comparables ; contrôle lisibilité à petite taille, taille réelle des outils et police manuscrite ;
+- créer une scène fictive vierge, dessiner, texte, flèche liée, déplacement, zoom/pan, sélection, annuler/rétablir ; vérifier à l'écran et dans la scène réellement relue ;
+- sauvegarder vers un fichier fictif, fermer et redémarrer entièrement, retrouver le contenu éditable et ouvrir une autre scène sans mélanger les deux ; tester interruption et secours ;
+- exporter PNG/SVG complet, comparer rendu réel à l'attendu (texte, couleurs, flèche, hachures, contenu hors viewport), tester copie dans un document local fictif ; ne pas envoyer quoi que ce soit ;
+- scénario d'export/sauvegarde refusé ou neutralisé : aucun faux succès, document/source préservés, trace exploitable et signalement local vérifié ;
+- F1 quatre rubriques, raccourcis réels, version, source/licences. Tester sans réseau obligatoire, pas de contournement de protections système.
+Faire des essais proportionnés ; documenter ce que l'automatisation ne prouve pas. Nettoyer les seuls résidus d'essai certains de la mission, arrêter ses serveurs/processus inutiles, vérifier après nettoyage que la bonne version s'ouvre encore. Aucun nettoyage global. Conserver les preuves, le livrable et les dépendances utiles.
+
+## Livrables
+
+README de démarrage, brief, AGENTS.md, code/lockfile/scripts, captures de référence de la démo, fichier exemple fictif, notice de licences, rapport reports/RM-001.md (faits vérifiés, limites, chemins, version, SHA source, recette graphique et technique, écart/refus/diagnostic, nettoyage), livraison VM avec SHA256 et manifeste. Aucune autre mission.
+
+Commit et push de tous les livrables textuels/sources de cette mission sur main (même verdict PARTIEL ou négatif), vérifier le SHA et les fichiers à distance. Ne pas versionner binaires, données utilisateur, secrets, captures privées. Ne pas forcer de push. Si échec, indiquer SHA local et cause. Arrêt après cette mission pour la recette indépendante de Dot et la découverte de David.
