@@ -1,0 +1,7 @@
+# Raconte-moi ! • règles locales
+
+- Atelier privé sur CODEX_VM, exclusivement dans ce dépôt. Lire la mission assignée. Ni Boîte, ni ZI, ni autre projet. Données de développement jetables avant le signal ATTENTION AUX DONNÉES, zéro migration. Protéger les documents et l’historique.
+- Référence interactive RM-001. Conserver le moteur officiel, Excalifont, la grande toile, la palette, les gestes et l’inspecteur. Comparer à thème, dimensions, scène et caméra identiques avant de changer un composant. Vérifier les deux thèmes, fenêtre réduite et écran entier.
+- Journal JSONL local borné, UTC, session, opération, version, gravité, composant, étape, durée, attendu, constaté et dernière étape vérifiée. Aucune donnée privée. Vérifier chaque résultat métier par relecture sur sa cible. Conserver le dernier état fiable et le signalement manuel avec aperçu.
+- Une version par mission dans le projet .NET. Exposer SHA source, notices et manifeste. Épingler les dépendances. Aucun choix de licence maison. Tester le véritable exe Windows autonome avec profil isolé. Conserver les preuves, nettoyer seulement les essais identifiés, arrêter les processus lancés et retester.
+- Rapport dans reports avec verdict, preuves, chemins, refus, limites, version, SHA et nettoyage. Pour RM-001 pousser sur main les sources et textes contrôlés, vérifier le distant. Aucun binaire, secret, contenu utilisateur ou capture privée. Pas de push forcé, de publication de build ni d’installateur. Arrêt après RM-001.

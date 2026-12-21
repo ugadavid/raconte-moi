@@ -1,0 +1,188 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "Raconte-moi !",
+  "name": "Sans titre",
+  "elements": [
+    {
+      "id": "UhqmcwMRTcaKV39d7T_oB",
+      "type": "rectangle",
+      "x": 607,
+      "y": 541,
+      "width": 270,
+      "height": 160,
+      "angle": 0,
+      "strokeColor": "#c93d30",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a0",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 2015851959,
+      "version": 8,
+      "versionNonce": 943469175,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "SfFhbAi9pj6wsQlFLnE7x"
+        },
+        {
+          "id": "2jNiLVXojLNzrSHJPV76e",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1797840081647,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "SfFhbAi9pj6wsQlFLnE7x",
+      "type": "text",
+      "x": 716.296012878418,
+      "y": 603.5,
+      "width": 51.40797424316406,
+      "height": 35,
+      "angle": 0,
+      "strokeColor": "#c93d30",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a1",
+      "roundness": null,
+      "seed": 954067705,
+      "version": 9,
+      "versionNonce": 514823289,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797840081647,
+      "link": null,
+      "locked": false,
+      "text": "lune",
+      "fontSize": 28,
+      "fontFamily": 5,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "UhqmcwMRTcaKV39d7T_oB",
+      "originalText": "lune",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "2jNiLVXojLNzrSHJPV76e",
+      "type": "arrow",
+      "x": 1180,
+      "y": 577,
+      "width": 295.3442165655555,
+      "height": 7.645383325899729,
+      "angle": 0,
+      "strokeColor": "#c93d30",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a2",
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1934888183,
+      "version": 10,
+      "versionNonce": 1889049945,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797840081647,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -295.3442165655555,
+          7.645383325899729
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": {
+        "elementId": "UhqmcwMRTcaKV39d7T_oB",
+        "focus": -0.391184064920694,
+        "gap": 9
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false
+    },
+    {
+      "id": "Fyu1w42PSXYvs8441iWkN",
+      "type": "freedraw",
+      "x": 595,
+      "y": 477,
+      "width": 373,
+      "height": 146,
+      "angle": 0,
+      "strokeColor": "#c93d30",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a3",
+      "roundness": null,
+      "seed": 908954169,
+      "version": 4,
+      "versionNonce": 1467551737,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1797840089589,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          373,
+          -146
+        ],
+        [
+          373,
+          -146
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        373,
+        -146
+      ]
+    }
+  ],
+  "appState": {},
+  "files": {},
+  "local": {
+    "dirty": true,
+    "example": false
+  }
+}

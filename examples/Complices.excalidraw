@@ -1,0 +1,2881 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "Raconte-moi !",
+  "name": "Une idée, trois complices",
+  "elements": [
+    {
+      "id": "etoile01",
+      "type": "text",
+      "x": 254,
+      "y": 0,
+      "width": 267.12,
+      "height": 70.0,
+      "angle": -0.032,
+      "strokeColor": "#141416",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1337,
+      "version": 1,
+      "versionNonce": 269,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "Une idée,",
+      "originalText": "Une idée,",
+      "fontSize": 56,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "etoile02",
+      "type": "text",
+      "x": 520,
+      "y": 0,
+      "width": 445.20000000000005,
+      "height": 70.0,
+      "angle": -0.018,
+      "strokeColor": "#c93d30",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 2674,
+      "version": 1,
+      "versionNonce": 538,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "trois complices",
+      "originalText": "trois complices",
+      "fontSize": 56,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "etoile03",
+      "type": "line",
+      "x": 527,
+      "y": 78,
+      "width": 362,
+      "height": 7,
+      "angle": 0,
+      "strokeColor": "#c93d30",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2.6,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 4011,
+      "version": 1,
+      "versionNonce": 807,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          141,
+          -7
+        ],
+        [
+          292,
+          -5
+        ],
+        [
+          362,
+          0
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile04",
+      "type": "line",
+      "x": 205,
+      "y": 4,
+      "width": 20,
+      "height": 15,
+      "angle": 0,
+      "strokeColor": "#a36604",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 5348,
+      "version": 1,
+      "versionNonce": 1076,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          15
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile05",
+      "type": "line",
+      "x": 222,
+      "y": -10,
+      "width": 10,
+      "height": 18,
+      "angle": 0,
+      "strokeColor": "#a36604",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 6685,
+      "version": 1,
+      "versionNonce": 1345,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          18
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile06",
+      "type": "freedraw",
+      "x": 949,
+      "y": 6,
+      "width": 27.200000000000045,
+      "height": 34,
+      "angle": 0,
+      "strokeColor": "#a36604",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 1.4,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 8022,
+      "version": 1,
+      "versionNonce": 1614,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          3.740000000000009,
+          13.600000000000001
+        ],
+        [
+          13.600000000000023,
+          17
+        ],
+        [
+          3.740000000000009,
+          19.55
+        ],
+        [
+          0,
+          34
+        ],
+        [
+          -3.57000000000005,
+          19.89
+        ],
+        [
+          -13.600000000000023,
+          17
+        ],
+        [
+          -2.8899999999999864,
+          13.77
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null,
+      "pressures": [],
+      "simulatePressure": true
+    },
+    {
+      "id": "etoile07",
+      "type": "freedraw",
+      "x": 977,
+      "y": -3,
+      "width": 11.200000000000045,
+      "height": 14,
+      "angle": 0,
+      "strokeColor": "#a36604",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 1.4,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 9359,
+      "version": 1,
+      "versionNonce": 1883,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1.5399999999999636,
+          5.6
+        ],
+        [
+          5.600000000000023,
+          7
+        ],
+        [
+          1.5399999999999636,
+          8.05
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          -1.4700000000000273,
+          8.190000000000001
+        ],
+        [
+          -5.600000000000023,
+          7
+        ],
+        [
+          -1.1900000000000546,
+          5.67
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null,
+      "pressures": [],
+      "simulatePressure": true
+    },
+    {
+      "id": "etoile08",
+      "type": "freedraw",
+      "x": 532,
+      "y": 324,
+      "width": 115,
+      "height": 137,
+      "angle": 0,
+      "strokeColor": "#a36604",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 3,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 10696,
+      "version": 1,
+      "versionNonce": 2152,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -4,
+          -14
+        ],
+        [
+          -12,
+          -26
+        ],
+        [
+          -22,
+          -39
+        ],
+        [
+          -29,
+          -53
+        ],
+        [
+          -34,
+          -71
+        ],
+        [
+          -34,
+          -88
+        ],
+        [
+          -29,
+          -105
+        ],
+        [
+          -20,
+          -118
+        ],
+        [
+          -6,
+          -127
+        ],
+        [
+          10,
+          -133
+        ],
+        [
+          27,
+          -135
+        ],
+        [
+          44,
+          -133
+        ],
+        [
+          60,
+          -124
+        ],
+        [
+          71,
+          -113
+        ],
+        [
+          79,
+          -96
+        ],
+        [
+          81,
+          -79
+        ],
+        [
+          78,
+          -61
+        ],
+        [
+          72,
+          -45
+        ],
+        [
+          63,
+          -33
+        ],
+        [
+          50,
+          -19
+        ],
+        [
+          47,
+          -7
+        ],
+        [
+          47,
+          -2
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null,
+      "pressures": [],
+      "simulatePressure": true
+    },
+    {
+      "id": "etoile09",
+      "type": "freedraw",
+      "x": 547,
+      "y": 323,
+      "width": 46,
+      "height": 77,
+      "angle": 0,
+      "strokeColor": "#a36604",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 1.8,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 12033,
+      "version": 1,
+      "versionNonce": 2421,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -2,
+          -23
+        ],
+        [
+          -8,
+          -46
+        ],
+        [
+          -15,
+          -65
+        ],
+        [
+          -16,
+          -72
+        ],
+        [
+          -12,
+          -76
+        ],
+        [
+          -6,
+          -74
+        ],
+        [
+          0,
+          -65
+        ],
+        [
+          6,
+          -62
+        ],
+        [
+          14,
+          -68
+        ],
+        [
+          20,
+          -76
+        ],
+        [
+          27,
+          -77
+        ],
+        [
+          30,
+          -71
+        ],
+        [
+          25,
+          -58
+        ],
+        [
+          18,
+          -40
+        ],
+        [
+          14,
+          -19
+        ],
+        [
+          13,
+          -2
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null,
+      "pressures": [],
+      "simulatePressure": true
+    },
+    {
+      "id": "etoile10",
+      "type": "line",
+      "x": 533,
+      "y": 335,
+      "width": 43,
+      "height": 3,
+      "angle": 0,
+      "strokeColor": "#141416",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2.8,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 13370,
+      "version": 1,
+      "versionNonce": 2690,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          43,
+          -3
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile11",
+      "type": "line",
+      "x": 536,
+      "y": 344,
+      "width": 37,
+      "height": 3,
+      "angle": 0,
+      "strokeColor": "#141416",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2.8,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 14707,
+      "version": 1,
+      "versionNonce": 2959,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          37,
+          -3
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile12",
+      "type": "line",
+      "x": 539,
+      "y": 353,
+      "width": 31,
+      "height": 3,
+      "angle": 0,
+      "strokeColor": "#141416",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2.8,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 16044,
+      "version": 1,
+      "versionNonce": 3228,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          31,
+          -3
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile13",
+      "type": "freedraw",
+      "x": 544,
+      "y": 361,
+      "width": 23,
+      "height": 8,
+      "angle": 0,
+      "strokeColor": "#141416",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 17381,
+      "version": 1,
+      "versionNonce": 3497,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          13,
+          6
+        ],
+        [
+          21,
+          2
+        ],
+        [
+          23,
+          -2
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null,
+      "pressures": [],
+      "simulatePressure": true
+    },
+    {
+      "id": "etoile14",
+      "type": "line",
+      "x": 480.69905684681555,
+      "y": 269.1268130005473,
+      "width": 15.241219108345526,
+      "height": 4.868802736957331,
+      "angle": 0,
+      "strokeColor": "#a36604",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2.6,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 18718,
+      "version": 1,
+      "versionNonce": 3766,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -15.241219108345526,
+          4.868802736957331
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile15",
+      "type": "line",
+      "x": 478.00619212091965,
+      "y": 233.8320723218328,
+      "width": 28.62590292940166,
+      "height": 4.643025035090107,
+      "angle": 0,
+      "strokeColor": "#a36604",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2.6,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 20055,
+      "version": 1,
+      "versionNonce": 4035,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -28.62590292940166,
+          -4.643025035090107
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile16",
+      "type": "line",
+      "x": 492.0104681684011,
+      "y": 201.17611009763652,
+      "width": 12.920929606481828,
+      "height": 9.436608400497573,
+      "angle": 0,
+      "strokeColor": "#a36604",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2.6,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 21392,
+      "version": 1,
+      "versionNonce": 4304,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -12.920929606481828,
+          -9.436608400497573
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile17",
+      "type": "line",
+      "x": 519.6748697404327,
+      "y": 178.24081009715502,
+      "width": 13.133702275992981,
+      "height": 25.85548035766454,
+      "angle": 0,
+      "strokeColor": "#a36604",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2.6,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 22729,
+      "version": 1,
+      "versionNonce": 4573,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -13.133702275992981,
+          -25.85548035766454
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile18",
+      "type": "line",
+      "x": 555.0,
+      "y": 170.0,
+      "width": 0,
+      "height": 16.0,
+      "angle": 0,
+      "strokeColor": "#a36604",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2.6,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 24066,
+      "version": 1,
+      "versionNonce": 4842,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.0,
+          -16.0
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile19",
+      "type": "line",
+      "x": 590.3251302595673,
+      "y": 178.24081009715502,
+      "width": 13.133702275992981,
+      "height": 25.85548035766454,
+      "angle": 0,
+      "strokeColor": "#a36604",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2.6,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 25403,
+      "version": 1,
+      "versionNonce": 5111,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          13.133702275992981,
+          -25.85548035766454
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile20",
+      "type": "line",
+      "x": 617.9895318315989,
+      "y": 201.17611009763652,
+      "width": 12.920929606481828,
+      "height": 9.436608400497573,
+      "angle": 0,
+      "strokeColor": "#a36604",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2.6,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 26740,
+      "version": 1,
+      "versionNonce": 5380,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          12.920929606481828,
+          -9.436608400497573
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile21",
+      "type": "line",
+      "x": 631.9938078790804,
+      "y": 233.8320723218328,
+      "width": 28.62590292940166,
+      "height": 4.643025035090107,
+      "angle": 0,
+      "strokeColor": "#a36604",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2.6,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 28077,
+      "version": 1,
+      "versionNonce": 5649,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          28.62590292940166,
+          -4.643025035090107
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile22",
+      "type": "line",
+      "x": 629.3009431531844,
+      "y": 269.1268130005473,
+      "width": 15.241219108345526,
+      "height": 4.868802736957331,
+      "angle": 0,
+      "strokeColor": "#a36604",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2.6,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 29414,
+      "version": 1,
+      "versionNonce": 5918,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          15.241219108345526,
+          4.868802736957331
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile23",
+      "type": "text",
+      "x": 490,
+      "y": 384,
+      "width": 144.16,
+      "height": 42.5,
+      "angle": -0.05,
+      "strokeColor": "#141416",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 30751,
+      "version": 1,
+      "versionNonce": 6187,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "Et si… ?",
+      "originalText": "Et si… ?",
+      "fontSize": 34,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "etoile24",
+      "type": "rectangle",
+      "x": 24,
+      "y": 240,
+      "width": 286,
+      "height": 94,
+      "angle": 0,
+      "strokeColor": "#007857",
+      "backgroundColor": "#cbe0dc",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 32088,
+      "version": 1,
+      "versionNonce": 6456,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "etoile25",
+          "type": "text"
+        },
+        {
+          "type": "arrow",
+          "id": "etoile30"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "etoile25",
+      "type": "text",
+      "x": 29,
+      "y": 266,
+      "width": 276,
+      "height": 41.25,
+      "angle": 0,
+      "strokeColor": "#007857",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 33425,
+      "version": 1,
+      "versionNonce": 6725,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "Imaginer",
+      "originalText": "Imaginer",
+      "fontSize": 33,
+      "fontFamily": 5,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "etoile24",
+      "autoResize": false,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "etoile26",
+      "type": "rectangle",
+      "x": 798,
+      "y": 240,
+      "width": 286,
+      "height": 94,
+      "angle": 0,
+      "strokeColor": "#1167a3",
+      "backgroundColor": "#d4e2f1",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 34762,
+      "version": 1,
+      "versionNonce": 6994,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "etoile27",
+          "type": "text"
+        },
+        {
+          "type": "arrow",
+          "id": "etoile31"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "etoile27",
+      "type": "text",
+      "x": 803,
+      "y": 266,
+      "width": 276,
+      "height": 41.25,
+      "angle": 0,
+      "strokeColor": "#1167a3",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 36099,
+      "version": 1,
+      "versionNonce": 7263,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "Dessiner",
+      "originalText": "Dessiner",
+      "fontSize": 33,
+      "fontFamily": 5,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "etoile26",
+      "autoResize": false,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "etoile28",
+      "type": "rectangle",
+      "x": 411,
+      "y": 521,
+      "width": 286,
+      "height": 94,
+      "angle": 0,
+      "strokeColor": "#c93d30",
+      "backgroundColor": "#f3e0e4",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 37436,
+      "version": 1,
+      "versionNonce": 7532,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "etoile29",
+          "type": "text"
+        },
+        {
+          "type": "arrow",
+          "id": "etoile32"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "etoile29",
+      "type": "text",
+      "x": 416,
+      "y": 547,
+      "width": 276,
+      "height": 41.25,
+      "angle": 0,
+      "strokeColor": "#c93d30",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 38773,
+      "version": 1,
+      "versionNonce": 7801,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "Raconter",
+      "originalText": "Raconter",
+      "fontSize": 33,
+      "fontFamily": 5,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "etoile28",
+      "autoResize": false,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "etoile30",
+      "type": "arrow",
+      "x": 455,
+      "y": 227,
+      "width": 134,
+      "height": 63,
+      "angle": 0,
+      "strokeColor": "#c93d30",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2.4,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 40110,
+      "version": 1,
+      "versionNonce": 8070,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -45,
+          -23
+        ],
+        [
+          -99,
+          -17
+        ],
+        [
+          -134,
+          40
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": {
+        "elementId": "etoile24",
+        "focus": 0,
+        "gap": 11
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile31",
+      "type": "arrow",
+      "x": 656,
+      "y": 228,
+      "width": 131,
+      "height": 67,
+      "angle": 0,
+      "strokeColor": "#c93d30",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2.4,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 41447,
+      "version": 1,
+      "versionNonce": 8339,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          49,
+          -25
+        ],
+        [
+          101,
+          -12
+        ],
+        [
+          131,
+          42
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": {
+        "elementId": "etoile26",
+        "focus": 0,
+        "gap": 11
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile32",
+      "type": "arrow",
+      "x": 547,
+      "y": 442,
+      "width": 6,
+      "height": 68,
+      "angle": 0,
+      "strokeColor": "#c93d30",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2.4,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 42784,
+      "version": 1,
+      "versionNonce": 8608,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          6,
+          33
+        ],
+        [
+          5,
+          68
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": {
+        "elementId": "etoile28",
+        "focus": 0,
+        "gap": 11
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile33",
+      "type": "text",
+      "x": 33,
+      "y": 361,
+      "width": 234.26000000000002,
+      "height": 32.5,
+      "angle": 0.025,
+      "strokeColor": "#141416",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 44121,
+      "version": 1,
+      "versionNonce": 8877,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "On part de quoi ?",
+      "originalText": "On part de quoi ?",
+      "fontSize": 26,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "etoile34",
+      "type": "text",
+      "x": 819,
+      "y": 361,
+      "width": 234.26000000000002,
+      "height": 32.5,
+      "angle": -0.04,
+      "strokeColor": "#141416",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 45458,
+      "version": 1,
+      "versionNonce": 9146,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "Un trait suffit !",
+      "originalText": "Un trait suffit !",
+      "fontSize": 26,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "etoile35",
+      "type": "text",
+      "x": 720,
+      "y": 550,
+      "width": 214.65,
+      "height": 33.75,
+      "angle": -0.07,
+      "strokeColor": "#a36604",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 46795,
+      "version": 1,
+      "versionNonce": 9415,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "À toi de jouer…",
+      "originalText": "À toi de jouer…",
+      "fontSize": 27,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "etoile36",
+      "type": "line",
+      "x": 104,
+      "y": 175,
+      "width": 106,
+      "height": 53,
+      "angle": 0,
+      "strokeColor": "#007857",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2.5,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 48132,
+      "version": 1,
+      "versionNonce": 9684,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          27,
+          -24
+        ],
+        [
+          56,
+          -29
+        ],
+        [
+          86,
+          -19
+        ],
+        [
+          106,
+          0
+        ],
+        [
+          83,
+          18
+        ],
+        [
+          52,
+          24
+        ],
+        [
+          23,
+          18
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile37",
+      "type": "ellipse",
+      "x": 142,
+      "y": 153,
+      "width": 34,
+      "height": 37,
+      "angle": 0,
+      "strokeColor": "#007857",
+      "backgroundColor": "#007857",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 49469,
+      "version": 1,
+      "versionNonce": 9953,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "etoile38",
+      "type": "line",
+      "x": 123,
+      "y": 144,
+      "width": 11,
+      "height": 18,
+      "angle": 0,
+      "strokeColor": "#007857",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 50806,
+      "version": 1,
+      "versionNonce": 10222,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -11,
+          -18
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile39",
+      "type": "line",
+      "x": 155,
+      "y": 134,
+      "width": 0,
+      "height": 18,
+      "angle": 0,
+      "strokeColor": "#007857",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 52143,
+      "version": 1,
+      "versionNonce": 10491,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -18
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile40",
+      "type": "line",
+      "x": 189,
+      "y": 141,
+      "width": 10,
+      "height": 18,
+      "angle": 0,
+      "strokeColor": "#007857",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 53480,
+      "version": 1,
+      "versionNonce": 10760,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          -18
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile41",
+      "type": "freedraw",
+      "x": 882,
+      "y": 209,
+      "width": 107,
+      "height": 80,
+      "angle": 0,
+      "strokeColor": "#1167a3",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2.6,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 54817,
+      "version": 1,
+      "versionNonce": 11029,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          16,
+          -28
+        ],
+        [
+          79,
+          -76
+        ],
+        [
+          88,
+          -80
+        ],
+        [
+          94,
+          -76
+        ],
+        [
+          107,
+          -60
+        ],
+        [
+          104,
+          -53
+        ],
+        [
+          39,
+          -5
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null,
+      "pressures": [],
+      "simulatePressure": true
+    },
+    {
+      "id": "etoile42",
+      "type": "line",
+      "x": 899,
+      "y": 181,
+      "width": 22,
+      "height": 22,
+      "angle": 0,
+      "strokeColor": "#1167a3",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 56154,
+      "version": 1,
+      "versionNonce": 11298,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          22,
+          22
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile43",
+      "type": "line",
+      "x": 952,
+      "y": 141,
+      "width": 23,
+      "height": 23,
+      "angle": 0,
+      "strokeColor": "#1167a3",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 57491,
+      "version": 1,
+      "versionNonce": 11567,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          23,
+          23
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile44",
+      "type": "line",
+      "x": 910,
+      "y": 189,
+      "width": 52,
+      "height": 39,
+      "angle": 0,
+      "strokeColor": "#1167a3",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 1.6,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 58828,
+      "version": 1,
+      "versionNonce": 11836,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          52,
+          -39
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile45",
+      "type": "freedraw",
+      "x": 884,
+      "y": 207,
+      "width": 15,
+      "height": 12,
+      "angle": 0,
+      "strokeColor": "#1167a3",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 3,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 60165,
+      "version": 1,
+      "versionNonce": 12105,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          15,
+          -3
+        ],
+        [
+          9,
+          -12
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null,
+      "pressures": [],
+      "simulatePressure": true
+    },
+    {
+      "id": "etoile46",
+      "type": "line",
+      "x": 265,
+      "y": 565,
+      "width": 96,
+      "height": 76,
+      "angle": 0,
+      "strokeColor": "#c93d30",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2.4,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 61502,
+      "version": 1,
+      "versionNonce": 12374,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          96,
+          -45
+        ],
+        [
+          66,
+          31
+        ],
+        [
+          45,
+          3
+        ],
+        [
+          96,
+          -45
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile47",
+      "type": "line",
+      "x": 265,
+      "y": 565,
+      "width": 56,
+      "height": 37,
+      "angle": 0,
+      "strokeColor": "#c93d30",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 62839,
+      "version": 1,
+      "versionNonce": 12643,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          44,
+          4
+        ],
+        [
+          42,
+          37
+        ],
+        [
+          56,
+          20
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile48",
+      "type": "line",
+      "x": 41,
+      "y": 472,
+      "width": 218,
+      "height": 111,
+      "angle": 0,
+      "strokeColor": "#c93d30",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 1.8,
+      "strokeStyle": "dashed",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 64176,
+      "version": 1,
+      "versionNonce": 12912,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          34,
+          49
+        ],
+        [
+          83,
+          70
+        ],
+        [
+          125,
+          58
+        ],
+        [
+          127,
+          24
+        ],
+        [
+          102,
+          21
+        ],
+        [
+          88,
+          47
+        ],
+        [
+          119,
+          87
+        ],
+        [
+          175,
+          111
+        ],
+        [
+          218,
+          105
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "etoile49",
+      "type": "freedraw",
+      "x": 225,
+      "y": 472,
+      "width": 24.0,
+      "height": 30,
+      "angle": 0,
+      "strokeColor": "#a36604",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 1.4,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 65513,
+      "version": 1,
+      "versionNonce": 13181,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          3.3000000000000114,
+          12.0
+        ],
+        [
+          12.0,
+          15
+        ],
+        [
+          3.3000000000000114,
+          17.25
+        ],
+        [
+          0,
+          30
+        ],
+        [
+          -3.1500000000000057,
+          17.55000000000001
+        ],
+        [
+          -12.0,
+          15
+        ],
+        [
+          -2.5500000000000114,
+          12.149999999999977
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null,
+      "pressures": [],
+      "simulatePressure": true
+    },
+    {
+      "id": "etoile50",
+      "type": "freedraw",
+      "x": 390,
+      "y": 333,
+      "width": 19.200000000000045,
+      "height": 24,
+      "angle": 0,
+      "strokeColor": "#5c4ab3",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 1.4,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 66850,
+      "version": 1,
+      "versionNonce": 13450,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2.6399999999999864,
+          9.600000000000023
+        ],
+        [
+          9.600000000000023,
+          12
+        ],
+        [
+          2.6399999999999864,
+          13.800000000000011
+        ],
+        [
+          0,
+          24
+        ],
+        [
+          -2.519999999999982,
+          14.04000000000002
+        ],
+        [
+          -9.600000000000023,
+          12
+        ],
+        [
+          -2.0400000000000205,
+          9.720000000000027
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null,
+      "pressures": [],
+      "simulatePressure": true
+    },
+    {
+      "id": "etoile51",
+      "type": "freedraw",
+      "x": 735,
+      "y": 371,
+      "width": 20.799999999999955,
+      "height": 26,
+      "angle": 0,
+      "strokeColor": "#007857",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 1.4,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 68187,
+      "version": 1,
+      "versionNonce": 13719,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2.8600000000000136,
+          10.399999999999977
+        ],
+        [
+          10.399999999999977,
+          13
+        ],
+        [
+          2.8600000000000136,
+          14.949999999999989
+        ],
+        [
+          0,
+          26
+        ],
+        [
+          -2.730000000000018,
+          15.20999999999998
+        ],
+        [
+          -10.399999999999977,
+          13
+        ],
+        [
+          -2.2100000000000364,
+          10.529999999999973
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null,
+      "pressures": [],
+      "simulatePressure": true
+    },
+    {
+      "id": "etoile52",
+      "type": "freedraw",
+      "x": 754,
+      "y": 355,
+      "width": 9.599999999999909,
+      "height": 12,
+      "angle": 0,
+      "strokeColor": "#007857",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 1.4,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 69524,
+      "version": 1,
+      "versionNonce": 13988,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1.32000000000005,
+          4.800000000000011
+        ],
+        [
+          4.7999999999999545,
+          6
+        ],
+        [
+          1.32000000000005,
+          6.899999999999977
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          -1.259999999999991,
+          7.019999999999982
+        ],
+        [
+          -4.7999999999999545,
+          6
+        ],
+        [
+          -1.0199999999999818,
+          4.860000000000014
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null,
+      "pressures": [],
+      "simulatePressure": true
+    },
+    {
+      "id": "etoile53",
+      "type": "freedraw",
+      "x": 1011,
+      "y": 506,
+      "width": 25.59999999999991,
+      "height": 32,
+      "angle": 0,
+      "strokeColor": "#a36604",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 1.4,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 70861,
+      "version": 1,
+      "versionNonce": 14257,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          3.519999999999982,
+          12.799999999999955
+        ],
+        [
+          12.799999999999955,
+          16
+        ],
+        [
+          3.519999999999982,
+          18.399999999999977
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          -3.3600000000000136,
+          18.720000000000027
+        ],
+        [
+          -12.799999999999955,
+          16
+        ],
+        [
+          -2.7200000000000273,
+          12.960000000000036
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null,
+      "pressures": [],
+      "simulatePressure": true
+    },
+    {
+      "id": "etoile54",
+      "type": "freedraw",
+      "x": 912,
+      "y": 585,
+      "width": 96,
+      "height": 49,
+      "angle": 0,
+      "strokeColor": "#a36604",
+      "backgroundColor": "transparent",
+      "fillStyle": "cross-hatch",
+      "strokeWidth": 1.6,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 72198,
+      "version": 1,
+      "versionNonce": 14526,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          11,
+          -2
+        ],
+        [
+          29,
+          -10
+        ],
+        [
+          46,
+          -22
+        ],
+        [
+          54,
+          -33
+        ],
+        [
+          54,
+          -43
+        ],
+        [
+          47,
+          -49
+        ],
+        [
+          37,
+          -48
+        ],
+        [
+          31,
+          -43
+        ],
+        [
+          33,
+          -31
+        ],
+        [
+          43,
+          -18
+        ],
+        [
+          63,
+          -7
+        ],
+        [
+          82,
+          -11
+        ],
+        [
+          96,
+          -21
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "lastCommittedPoint": null,
+      "pressures": [],
+      "simulatePressure": true
+    }
+  ],
+  "appState": {},
+  "files": {}
+}
