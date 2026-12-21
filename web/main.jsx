@@ -206,6 +206,7 @@ function App(){
       UIOptions={options} onChange={changed} onLinkOpen={(_,e)=>e.preventDefault()} aiEnabled={false}/>
     <div className="rm identity">
       <Tool icon="menu" title="Menu" click={()=>show(mode==='menu'?'':'menu')}/>
+      <img src="/Corail-128.png" alt="Corail" width="32" height="32" draggable="false"/>
       <div><strong>Raconte-moi !</strong><small>{dirty?'Modifié':saved?'Enregistré':board.example?'Exemple':board.key===1?'Session locale':'Tableau local'}</small>
       <input aria-label="Titre du tableau" maxLength={100} value={title} onFocus={e=>e.target.select()}
         onKeyDown={e=>{if(['Enter','Escape'].includes(e.key)) {e.target.blur();focus()}e.stopPropagation()}}

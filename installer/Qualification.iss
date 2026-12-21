@@ -1,7 +1,14 @@
 #ifndef Qualification
-  #error Phase A uniquement. Identité graphique non approuvée.
+  #error Script réservé à la qualification.
 #endif
 #define Label "Raconte-moi ! (qualification RM-002)"
+#ifdef Predecessor
+  #define InstallFolder "Raconte-moi"
+  #define Shortcut "Raconte-moi !"
+#else
+  #define InstallFolder "Raconte-moi-Qualification"
+  #define Shortcut Label
+#endif
 #define Numeric GetVersionNumbersString(Payload + "\Raconte-moi.exe")
 #define Version "alpha-" + Numeric
 #define RuntimeKey "Software\Microsoft\EdgeUpdate\Clients\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}"
@@ -18,7 +25,7 @@ VersionInfoProductVersion={#Numeric}
 VersionInfoProductTextVersion={#Version}
 VersionInfoDescription={#Label} — essai non livrable
 VersionInfoProductName={#Label}
-DefaultDirName={localappdata}\Programs\Raconte-moi-Qualification
+DefaultDirName={localappdata}\Programs\{#InstallFolder}
 UsePreviousAppDir=no
 DisableDirPage=yes
 DisableProgramGroupPage=yes
@@ -35,8 +42,7 @@ UninstallDisplayIcon={app}\Raconte-moi.exe
 UninstallDisplayName={#Label}
 CloseApplications=no
 RestartApplications=no
-; Phase B : SetupIconFile, WizardImageFile et WizardSmallImageFile seulement
-; après validation des fichiers. Pas d'illustration maison pour les essais.
+; Le prédécesseur conserve l’identité de RM-001. Voir Setup.iss pour Corail.
 
 [Languages]
 Name: "fr"; MessagesFile: "compiler:Languages\French.isl"
@@ -51,7 +57,7 @@ Source: "{#Payload}\Manifeste.json"; DestDir: "{app}"; Flags: ignoreversion
 Source: "{#Payload}\SHA256.txt"; DestDir: "{app}"; Flags: ignoreversion
 
 [Icons]
-Name: "{userprograms}\{#Label}"; Filename: "{app}\Raconte-moi.exe"; Parameters: "--recette"; WorkingDir: "{#IsolatedDir}"
+Name: "{userprograms}\{#Shortcut}"; Filename: "{app}\Raconte-moi.exe"; Parameters: "--recette"; WorkingDir: "{#IsolatedDir}"
 
 [Code]
 function HasRuntime(Root: Integer): Boolean;
@@ -82,7 +88,7 @@ end;
 function PrepareToInstall(var NeedsRestart: Boolean): String;
 begin
   Result := '';
-  if CompareText(ExpandConstant('{app}'), ExpandConstant('{localappdata}\Programs\Raconte-moi-Qualification')) <> 0 then
+  if CompareText(ExpandConstant('{app}'), ExpandConstant('{localappdata}\Programs\{#InstallFolder}')) <> 0 then
     Result := 'Emplacement de qualification inattendu.'
   else if CheckForMutexes('Local\McSkys.RaconteMoi.tests') then
     Result := 'Fermez la fenêtre de recette de Raconte-moi ! avant de continuer.';

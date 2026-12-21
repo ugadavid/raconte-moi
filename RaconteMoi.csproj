@@ -7,6 +7,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <AssemblyName>Raconte-moi</AssemblyName>
+    <ApplicationIcon>installer\Corail\Windows\Raconte-moi.ico</ApplicationIcon>
     <Version>0.1.2.0</Version>
     <FileVersion>$(Version)</FileVersion>
     <InformationalVersion>alpha-$(Version)</InformationalVersion>
@@ -23,6 +24,8 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.Web.WebView2" Version="[1.0.4370.26]" />
     <EmbeddedResource Include="dist/**/*" LogicalName="web/%(RecursiveDir)%(Filename)%(Extension)" />
+    <EmbeddedResource Include="$(ApplicationIcon)" LogicalName="Corail.ico" />
+    <EmbeddedResource Include="installer\Corail\Windows\Corail-128.png" LogicalName="web/Corail-128.png" />
     <AssemblyMetadata Include="Source" Value="$(Revision)" />
   </ItemGroup>
   <Target Name="WinFormsOnly" BeforeTargets="ResolveAssemblyReferences">

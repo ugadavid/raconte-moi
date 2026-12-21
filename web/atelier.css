@@ -23,6 +23,7 @@ body.light {--surface:#fffdf6; --edge:#dedad0; --ink:#292831; --muted:#686370; -
 .rm .primary:hover, dialog .primary:hover {background:var(--accent); filter:brightness(1.09)}
 .rm svg,dialog svg {width:18px;height:18px;flex-shrink:0}
 .identity {left:15px;top:11px}
+.identity img {object-fit:contain;flex:none}
 .identity button {background:var(--surface);border:1px solid var(--edge)}
 .identity strong {font-weight:650;font-size:13px;margin-left:4px;color:var(--accent)}
 .identity input {display:block;width:min(237px,22vw);font-weight:600;font-size:15px;padding:3px 4px; text-overflow:ellipsis}
@@ -54,5 +55,6 @@ dialog .wide {width:100%;margin-top:8px;justify-content:flex-start;padding:12px}
 .toast {position:fixed;bottom:80px;left:50%;transform:translateX(-50%);max-width:76vw;border:1px solid var(--edge);background:var(--surface);padding:12px 20px;box-shadow:0 5px 25px #0002;border-radius:12px;z-index:10}
 @media(max-width:1260px){.actions span,.foot span {display:none}.identity input {width:155px}.identity strong {font-size:12px}.identity small {font-size:11px}}
 @media(max-width:1040px){.identity input {width:112px}.actions {gap:4px}.actions button {padding:7px}.identity {left:8px}.actions {right:8px}.palette{left:58%}}
-@media(max-width:1040px){.identity strong {display:none}.identity small {margin-left:4px}}
+@media(max-width:1100px){.identity input {width:clamp(82px,calc(50vw - 390px),155px)}}
+@media(max-width:1060px){.identity strong {display:none}.identity small {margin-left:4px}}
 @media(max-width:935px){.identity,.actions {top:78px}.identity {left:50%;transform:translateX(-50%)}.menu {top:130px;left:32%}#root .HintViewer{display:none}}

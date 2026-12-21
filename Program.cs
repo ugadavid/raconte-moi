@@ -28,9 +28,16 @@ sealed partial class Atelier : Form
         bool test = args.SequenceEqual(new[]{"--recette"});
         using var mutex = new Mutex(true, @"Local\McSkys.RaconteMoi" + (test ? ".tests" : ""), out var first);
         if (!first) { MessageBox.Show("Un atelier est déjà ouvert.", "Raconte-moi !"); return; }
-        var root = test ? Path.GetFullPath(".test/session") :
-            Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "McSkys");
-        Application.Run(new Atelier(root));
+        var local = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "McSkys");
+        // The per-user opt-in is independent of the working directory. Inno and
+        // the Start menu both launch the normal binary without arguments.
+        var isolated = Path.Combine(local, "Recette-Raconte-moi");
+        var vm = !test && Environment.MachineName.Equals("CODEX-VM", StringComparison.OrdinalIgnoreCase)
+            && Directory.Exists(isolated);
+        var root = test ? Path.GetFullPath(".test/session") : vm ? Path.Combine(isolated, ".test", "session") : local;
+        using var iconStream = Assembly.GetManifestResourceStream("Corail.ico")!;
+        using var icon = new Icon(iconStream, SystemInformation.IconSize);
+        Application.Run(new Atelier(root) { Icon = icon });
     }
 
     Atelier(string root)
@@ -86,7 +93,7 @@ sealed partial class Atelier : Form
             }
             var mime = Path.GetExtension(file) switch {
                 ".html" => "text/html", ".css" => "text/css", ".js" => "text/javascript",
-                ".woff2" => "font/woff2", ".json" => "application/json", _ => "text/plain"
+                ".woff2" => "font/woff2", ".png" => "image/png", ".json" => "application/json", _ => "text/plain"
             };
             e.Response = environment.CreateWebResourceResponse(Assembly.GetManifestResourceStream(key), 200, "OK",
                 "Content-Type: " + mime + "\r\nCache-Control: no-store\r\nX-Content-Type-Options: nosniff");
@@ -215,8 +222,8 @@ sealed partial class Atelier : Form
     void LocalDialog(FileDialog dialog)
     {
         dialog.AddToRecent = false;
-        if (data == Path.GetFullPath(".test/session/Raconte-moi"))
-            dialog.InitialDirectory = Path.GetFullPath(".test");
+        var work = Directory.GetParent(data)!.Parent!;
+        if (work.Name == ".test") dialog.InitialDirectory = work.FullName;
     }
     static Bitmap Decode(byte[] png)
     {
