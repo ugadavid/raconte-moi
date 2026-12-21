@@ -11,6 +11,9 @@ sealed partial class Atelier
         try {
             object result = true;
             switch(command){
+                case "names":
+                    CheckDocumentNames();
+                    break;
                 case "repair":
                     using(var doc = JsonDocument.Parse(Storage.Read(Draft))) {
                         result = doc.RootElement.GetProperty("elements").GetArrayLength()==4 &&

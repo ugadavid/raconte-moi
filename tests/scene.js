@@ -11,6 +11,7 @@ export async function check({api,fit,show,toggle,run,s,draft,switchTo}){
   const doc=()=>documentOf(api,s.title)
   const assert=async (ok,label)=>{await log((ok?'OK ':'ÉCHEC ')+label);if(!ok)throw Error(label)}
   if(phase++===0) {
+    await assert(await test('names'),'suggestions Windows et relecture des titres d’origine')
     await shot('reprise')
     const user=doc(), original=JSON.stringify(user)
     const [r,t,a,p]=user.elements

@@ -3,6 +3,7 @@ body {margin:0; font:14px 'Segoe UI',sans-serif; background:#18191c; color:var(-
  --surface:#25252e; --edge:#393943; --ink:#f3efe8; --muted:#b9b7c8; --accent:#a99af4; --hover:#3d3b51; --primary:#29213f; color-scheme:dark}
 body.light {--surface:#fffdf6; --edge:#dedad0; --ink:#292831; --muted:#686370; --accent:#6851be; --hover:#eee9fc; --primary:#fffdf6; color-scheme:light}
 #root {height:100vh}
+#root .excalidraw .HintViewer {color:var(--muted)}
 #root .excalidraw {
  --color-primary:var(--accent); --island-bg-color:var(--surface);
  --color-surface-low:var(--surface); --color-surface-high:var(--edge);

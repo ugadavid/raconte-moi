@@ -8,10 +8,10 @@ native.addEventListener('message',({data:{id,error,result}})=>{
   if(error) pending.reject(Object.assign(Error(error),{native:true}))
   else pending.resolve(result)
 })
-export function call(action,data='') {
+export function call(action,data='',title='') {
   return new Promise((resolve,reject)=>{
     const id=++seq
     waiting.set(id,{resolve,reject})
-    native.postMessage({id,action,data})
+    native.postMessage({id,action,data,title})
   })
 }

@@ -139,7 +139,7 @@ function App(){
       let data=json,reduced=false
       if(op==='save'||op==='editable') read(JSON.parse(json))
       else ({data,reduced}=await render(doc,theme,op==='svg'))
-      if(!await call(op,data)) {notify('Opération annulée.');return}
+      if(!await call(op,data,doc.name)) {notify('Opération annulée.');return}
       if(op==='save'&&json===JSON.stringify(documentOf(s.api,s.title))){
         mark(false);s.dirty=false;savedSet(true)
         if(!await draft())return

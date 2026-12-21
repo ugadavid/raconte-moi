@@ -7,7 +7,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <AssemblyName>Raconte-moi</AssemblyName>
-    <Version>0.1.1.0</Version>
+    <Version>0.1.2.0</Version>
     <FileVersion>$(Version)</FileVersion>
     <InformationalVersion>alpha-$(Version)</InformationalVersion>
     <RuntimeIdentifier>win-x64</RuntimeIdentifier>

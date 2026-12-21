@@ -40,7 +40,7 @@ sealed partial class Atelier : Form
 #endif
         data = Path.Combine(root, "Raconte-moi");
         journal = new(Path.Combine(root, "Logs", "Raconte-moi"), Version);
-        Text = "Raconte-moi !";
+        Text = $"Raconte-moi ! — {Version}";
         WindowState = FormWindowState.Maximized;
         MinimumSize = new(850, 580);
         Controls.Add(web);
@@ -98,17 +98,18 @@ sealed partial class Atelier : Form
             if (!m.TryGetProperty("id",out var id) || !id.TryGetInt32(out int request)) return;
             var action = m.GetProperty("action").GetString()!;
             var payload = m.GetProperty("data").GetString()!;
+            var title = m.GetProperty("title").GetString() ?? "";
 #if RECETTE
             if (action == "test") { Test(request, payload); return; }
 #endif
             // Native modal dialogs must run outside the WebView event callback.
-            BeginInvoke(() => Respond(request, action, payload));
+            BeginInvoke(() => Respond(request, action, payload, title));
         };
         core.Navigate(Home);
         web.Focus();
     }
 
-    void Respond(int id, string action, string input)
+    void Respond(int id, string action, string input, string title)
     {
         long start = Stopwatch.GetTimestamp();
         string expected = action switch {
@@ -131,7 +132,7 @@ sealed partial class Atelier : Form
                 "draft" => Write(Draft, input, true),
                 // Keep the known-good .previous while replacing a damaged primary.
                 "repair" => Write(Draft, input, false),
-                "save" or "editable" or "png" or "svg" => Save(action, input),
+                "save" or "editable" or "png" or "svg" => Save(action, input, title),
                 "image" => CopyImage(Convert.FromBase64String(input)),
                 "copy" => CopyText(input),
                 "open" => Open(),
@@ -191,14 +192,14 @@ sealed partial class Atelier : Form
         using var doc = JsonDocument.Parse(json);
         return json;
     }
-    bool? Save(string kind, string input)
+    bool? Save(string kind, string input, string title)
     {
         var ext = kind is "png" or "svg" ? kind : "excalidraw";
 #if RECETTE
         var target = Target(ext);
 #else
         using var dialog = new SaveFileDialog { Filter = $"Tableau (*.{ext})|*.{ext}", DefaultExt = ext,
-            FileName = "Mon idée." + ext, OverwritePrompt = true, RestoreDirectory = true };
+            FileName = DocumentName.Suggest(title, ext), OverwritePrompt = true, RestoreDirectory = true };
         LocalDialog(dialog);
         if (dialog.ShowDialog(this) != DialogResult.OK) return null;
         var target = dialog.FileName;
